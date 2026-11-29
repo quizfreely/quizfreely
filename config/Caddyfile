@@ -69,6 +69,6 @@ docs.quizfreely.org {
 docs.quizfreely.com {
     redir https://docs.quizfreely.org{uri} permanent
 }
-*.static.quizfreely.org {
+usercontent.static.quizfreely.org {
     reverse_proxy localhost:3902
 }
