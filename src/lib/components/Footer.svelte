@@ -3,6 +3,8 @@
   import IconCodeberg from "$lib/icons/Codeberg.svelte";
   import IconGitHub from "$lib/icons/GitHub.svelte";
   import HeartIcon from "$lib/icons/Heart.svelte";
+  import DiscordIcon from "$lib/icons/Discord.svelte";
+  import MatrixIcon from "$lib/icons/Matrix.svelte";
 </script>
 
 <div
@@ -16,8 +18,8 @@
 >
   <h2>Quizfreely</h2>
   <p style="max-width: 24rem; margin-left: auto; margin-right: auto;">
-    Quizfreely is a free and open-source non-profit project made by Ehan A &amp;
-    contributors
+    Quizfreely is a free and open-source non-profit
+    project made by <a href="https://ehan.dev" class="with-underline">Ehan A</a> and contributors
   </p>
   <div class="flex center compact-gap">
     <a href="https://codeberg.org/quizfreely/quizfreely" class="button faint">
@@ -94,17 +96,38 @@
       </div>
       <p class="fg0">Community</p>
       <div
-        class="flex col compact-gap"
-        style="width:fit-content; margin-top: 0.6rem;"
+        class="flex col"
+        style="gap: 0.5rem; width: fit-content; margin-top: 0.6rem;"
       >
-        <a href="https://matrix.to/#/#quizfreely-space:matrix.org"
-          >Matrix Space</a
+        <!-- <a href="https://quizfreely.org/discord">Discord</a> -->
+        <!-- <a href="https://github.com/quizfreely/quizfreely/discussions"> -->
+        <!--     GitHub Discussions -->
+        <!-- </a> -->
+        <!-- <a href="https://matrix.to/#/#quizfreely-space:matrix.org"> -->
+        <!--     Matrix -->
+        <!-- </a> -->
+        <a href="https://quizfreely.org/discord"
+            class="button alt text fg1"
+            style="justify-content: start; flex-wrap: nowrap; padding: 0.6rem 1.2rem;"
         >
-        <a href="https://quizfreely.org/discord">Discord Server</a>
+            <DiscordIcon /> Discord
+        </a>
+        <a href="https://github.com/quizfreely/quizfreely/discussions"
+            class="button alt text fg1"
+            style="justify-content: start; flex-wrap: nowrap; padding: 0.6rem 1.2rem;"
+        >
+            <IconGitHub /> GitHub Discussions
+        </a>
+        <a href="https://matrix.to/#/#quizfreely-space:matrix.org"
+            class="button alt text fg1"
+            style="justify-content: start; flex-wrap: nowrap; padding: 0.6rem 1.2rem;"
+        >
+            <MatrixIcon /> Matrix
+        </a>
       </div>
     </div>
   </div>
-  <div style="text-align: start; padding: 0px 2rem">
+  <div style="text-align: start; padding: 0px 2rem;">
     <p>
       v2.1.5 · <a href="/changelog/v2.0.0">New Features</a>
     </p>
