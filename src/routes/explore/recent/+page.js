@@ -34,9 +34,9 @@ export async function load({ url, fetch }) {
                 edges { node { id title user { displayName } termsCount updatedAt } }
                 pageInfo { hasNextPage hasPreviousPage startCursor endCursor }
               }
-              countDay: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}(after: $day, includePrivate: true)
-              countMonth: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}(after: $month, includePrivate: true)
-              countTotal: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}(includePrivate: true)
+              countDay: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}(after: $day)
+              countMonth: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}(after: $month)
+              countTotal: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}()
               termCount
             }`,
         variables: {
