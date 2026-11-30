@@ -9,8 +9,11 @@
 
     export function clear() {
         files = new DataTransfer().files
-        fileInput.value = "";
         filesArray = [];
+        if (fileInput != null) {
+            fileInput.value = "";
+        }
+        onChangeCallback(files);
     }
     export function getFiles() {
         return files;
