@@ -19,9 +19,9 @@ async function landingPageLoad({ fetch }) {
           username
           displayName
         }
-        countDay: studysetCount(after: $day, includePrivate: true)
-        countMonth: studysetCount(after: $month, includePrivate: true)
-        countTotal: studysetCount(includePrivate: true)
+        countDay: studysetCount(after: $day)
+        countMonth: studysetCount(after: $month)
+        countTotal: studysetCount()
         termCount
       }`,
       // query: `query {
