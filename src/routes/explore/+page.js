@@ -27,7 +27,7 @@ export async function load({ fetch }) {
                     }
                     countDay: studysetCount(after: $day)
                     countMonth: studysetCount(after: $month)
-                    countTotal: studysetCount()
+                    countTotal: studysetCount
                     termCount
                 }`,
                 variables: {
@@ -37,6 +37,7 @@ export async function load({ fetch }) {
             })
         });
         let apiRes = await rawApiRes.json();
+        console.log(apiRes)
         let authed = false;
         let authedUser;
         if (apiRes?.data?.authed) {

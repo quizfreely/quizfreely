@@ -36,7 +36,7 @@ export async function load({ url, fetch }) {
               }
               countDay: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}(after: $day)
               countMonth: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}(after: $month)
-              countTotal: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}()
+              countTotal: ${recentlyUpdated ? 'studysetUpdateCount' : 'studysetCount'}
               termCount
             }`,
         variables: {
