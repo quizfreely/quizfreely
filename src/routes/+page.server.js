@@ -21,7 +21,7 @@ async function landingPageLoad({ fetch }) {
         }
         countDay: studysetCount(after: $day)
         countMonth: studysetCount(after: $month)
-        countTotal: studysetCount()
+        countTotal: studysetCount
         termCount
       }`,
       // query: `query {
