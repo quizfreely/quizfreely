@@ -75,6 +75,11 @@
             <a href="/settings/account" class="settings-menu-link {page.data.settingsSection == "account" ? "current" : ""}">
                 Account
             </a>
+            {#if page.data.settingsSection == "debug"}
+                <a href="/settings/account" class="settings-menu-link current" style="--main: var(--extra); --main-alt: var(--extra-alt);">
+                    Debug
+                </a>
+            {/if}
         </div>
     </div>
     <div style="margin-top:0px">
