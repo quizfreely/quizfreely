@@ -1,5 +1,5 @@
 <script>
-    import { TraceMap, originalPositionFor, sourceContentFor } from "@jridgewell/trace-mapping";
+    import { TraceMap, originalPositionFor } from "@jridgewell/trace-mapping";
     import IconCheckmark from "$lib/icons/Checkmark.svelte";
 
     let mapStackTraceInput = "";
