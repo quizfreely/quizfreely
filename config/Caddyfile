@@ -55,13 +55,6 @@ quizfreely.org {
 www.quizfreely.org, quizfreely.com, www.quizfreely.com, quizfreely.ehan.dev, quizlate.ehan.dev {
         redir https://quizfreely.org{uri} permanent
 }
-docs.quizfreely.org {
-        root * /srv/quizfreely-docs/www
-        encode zstd gzip
-
-        try_files {path} {path}/ /404.html
-        file_server
-}
 docs.quizfreely.com {
         redir https://docs.quizfreely.org{uri} permanent
 }
