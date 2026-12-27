@@ -30,7 +30,7 @@
         </div>
     </div>
 </div>
-<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block"><path fill="color-mix(in srgb, var(--main) 10%, var(--extra-bg))" d="M0,54.0 C80.0,52.7 320.0,40.0 480.0,45.9 C640.0,51.8 800.0,92.5 960.0,89.3 C1120.0,86.0 1360.0,36.8 1440.0,26.4 L1440,140 L0,140 Z"/><path fill="var(--extra-bg)" d="M0,117.1 C80.0,119.5 320.0,138.0 480.0,131.6 C640.0,125.2 800.0,86.0 960.0,78.7 C1120.0,71.5 1360.0,86.8 1440.0,88.4 L1440,140 L0,140 Z"/></svg>
+<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;min-height:60px;max-height:140px;"><path fill="color-mix(in srgb, var(--main) 10%, var(--extra-bg))" d="M0,54.0 C80.0,52.7 320.0,40.0 480.0,45.9 C640.0,51.8 800.0,92.5 960.0,89.3 C1120.0,86.0 1360.0,36.8 1440.0,26.4 L1440,140 L0,140 Z"/><path fill="var(--extra-bg)" d="M0,117.1 C80.0,119.5 320.0,138.0 480.0,131.6 C640.0,125.2 800.0,86.0 960.0,78.7 C1120.0,71.5 1360.0,86.8 1440.0,88.4 L1440,140 L0,140 Z"/></svg>
   <div class="grid page extra" style="padding-top: 2rem;">
     <div class="content">
         <table class="inner background-bg1" style="padding: 1rem; border: none;">
@@ -212,7 +212,7 @@
         </div>
     </div>
   </div>
-<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;margin-top:0;background-color:var(--extra-bg);"><path fill="color-mix(in srgb, var(--extra) 10%, var(--extra-bg))" d="M0,38.3 C48.0,35.9 192.0,25.9 288.0,23.9 C384.0,21.9 480.0,19.2 576.0,26.3 C672.0,33.5 768.0,65.4 864.0,66.7 C960.0,67.9 1056.0,29.4 1152.0,33.7 C1248.0,38.0 1392.0,82.6 1440.0,92.4 L1440,140 L0,140 Z"/><path fill="var(--bg-1)" d="M0,101.4 C48.0,102.8 192.0,106.4 288.0,109.7 C384.0,112.9 480.0,117.6 576.0,120.8 C672.0,124.0 768.0,134.1 864.0,128.7 C960.0,123.3 1056.0,96.5 1152.0,88.2 C1248.0,79.9 1392.0,80.4 1440.0,78.9 L1440,140 L0,140 Z"/></svg>
+<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;margin-top:0;background-color:var(--extra-bg);min-height:60px;max-height:120px;"><path fill="color-mix(in srgb, var(--extra) 10%, var(--extra-bg))" d="M0,38.3 C48.0,35.9 192.0,25.9 288.0,23.9 C384.0,21.9 480.0,19.2 576.0,26.3 C672.0,33.5 768.0,65.4 864.0,66.7 C960.0,67.9 1056.0,29.4 1152.0,33.7 C1248.0,38.0 1392.0,82.6 1440.0,92.4 L1440,140 L0,140 Z"/><path fill="var(--bg-1)" d="M0,101.4 C48.0,102.8 192.0,106.4 288.0,109.7 C384.0,112.9 480.0,117.6 576.0,120.8 C672.0,124.0 768.0,134.1 864.0,128.7 C960.0,123.3 1056.0,96.5 1152.0,88.2 C1248.0,79.9 1392.0,80.4 1440.0,78.9 L1440,140 L0,140 Z"/></svg>
   <div class="grid page" style="margin-top: 3rem;">
     <div class="content">
       <div>

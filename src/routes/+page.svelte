@@ -48,7 +48,7 @@
         </div>
     </div>
 </div>
-<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block"><path fill="color-mix(in srgb, var(--main) 10%, var(--extra-bg))" d="M0,54.0 C80.0,52.7 320.0,40.0 480.0,45.9 C640.0,51.8 800.0,92.5 960.0,89.3 C1120.0,86.0 1360.0,36.8 1440.0,26.4 L1440,140 L0,140 Z"/><path fill="var(--extra-bg)" d="M0,117.1 C80.0,119.5 320.0,138.0 480.0,131.6 C640.0,125.2 800.0,86.0 960.0,78.7 C1120.0,71.5 1360.0,86.8 1440.0,88.4 L1440,140 L0,140 Z"/></svg>
+<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;min-height:60px;max-height:140px;"><path fill="color-mix(in srgb, var(--main) 10%, var(--extra-bg))" d="M0,54.0 C80.0,52.7 320.0,40.0 480.0,45.9 C640.0,51.8 800.0,92.5 960.0,89.3 C1120.0,86.0 1360.0,36.8 1440.0,26.4 L1440,140 L0,140 Z"/><path fill="var(--extra-bg)" d="M0,117.1 C80.0,119.5 320.0,138.0 480.0,131.6 C640.0,125.2 800.0,86.0 960.0,78.7 C1120.0,71.5 1360.0,86.8 1440.0,88.4 L1440,140 L0,140 Z"/></svg>
 <div class="grid page extra" style="padding-top: 2rem;">
     <div class="content">
         <div class="grid list grid-list-but-different">
@@ -79,7 +79,7 @@
         </div>
     </div>
 </div>
-<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;margin-top:0;background-color:var(--extra-bg);"><path fill="color-mix(in srgb, var(--extra) 10%, var(--extra-bg))" d="M0,35.3 C60.0,35.5 240.0,30.3 360.0,36.0 C480.0,41.7 600.0,63.6 720.0,69.5 C840.0,75.5 960.0,77.1 1080.0,71.9 C1200.0,66.7 1380.0,44.1 1440.0,38.5 L1440,140 L0,140 Z"/><path fill="var(--bg-1)" d="M0,101.7 C60.0,104.7 240.0,123.3 360.0,119.7 C480.0,116.0 600.0,76.9 720.0,79.8 C840.0,82.8 960.0,134.4 1080.0,137.5 C1200.0,140.6 1380.0,104.9 1440.0,98.4 L1440,140 L0,140 Z"/></svg>
+<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;margin-top:0;background-color:var(--extra-bg);min-height:60px;max-height:120px;"><path fill="color-mix(in srgb, var(--extra) 10%, var(--extra-bg))" d="M0,35.3 C60.0,35.5 240.0,30.3 360.0,36.0 C480.0,41.7 600.0,63.6 720.0,69.5 C840.0,75.5 960.0,77.1 1080.0,71.9 C1200.0,66.7 1380.0,44.1 1440.0,38.5 L1440,140 L0,140 Z"/><path fill="var(--bg-1)" d="M0,101.7 C60.0,104.7 240.0,123.3 360.0,119.7 C480.0,116.0 600.0,76.9 720.0,79.8 C840.0,82.8 960.0,134.4 1080.0,137.5 C1200.0,140.6 1380.0,104.9 1440.0,98.4 L1440,140 L0,140 Z"/></svg>
 <div class="grid page" style="margin-top: 2rem;">
     <div class="content">
         <div class="flex center">
@@ -101,8 +101,8 @@
         </div>
     </div>
 </div>
-<svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block"><path fill="var(--bg-0)" d="M0,30.8 C80.0,36.6 320.0,69.0 480.0,65.2 C640.0,61.5 800.0,12.7 960.0,8.3 C1120.0,3.9 1360.0,33.8 1440.0,38.9 L1440,120 L0,120 Z"/></svg>
-<div class="grid page background-bg0" style="margin-top: 0; padding-top: 1rem; padding-bottom: 0px;">
+<svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;min-height:60px;max-height:120px;"><path fill="var(--bg-0)" d="M0,30.8 C80.0,36.6 320.0,69.0 480.0,65.2 C640.0,61.5 800.0,12.7 960.0,8.3 C1120.0,3.9 1360.0,33.8 1440.0,38.9 L1440,120 L0,120 Z"/></svg>
+<div class="grid page background-bg0" style="margin-top: 0; padding-top: 2rem; padding-bottom: 0px;">
     <div class="content">
         <div>
             <h2 class="h3">Quizfreely is <span class="love">non-profit</span></h2>
@@ -135,8 +135,7 @@
         </div>
     </div>
 </div>
-<!-- <svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;margin-top:0;background-color:var(--bg-0);padding-top:1rem;"><path fill="var(--bg-1)" d="M0,35.3 C60.0,35.5 240.0,30.3 360.0,36.0 C480.0,41.7 600.0,63.6 720.0,69.5 C840.0,75.5 960.0,77.1 1080.0,71.9 C1200.0,66.7 1380.0,44.1 1440.0,38.5 L1440,140 L0,140 Z"/></svg> -->
-<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;margin-top:0;background-color:var(--bg-0);padding-top:1rem;"><path fill="color-mix(in srgb, var(--love) 10%, var(--bg-0))" d="M0,63.6 C60.0,67.7 240.0,97.5 360.0,88.1 C480.0,78.7 600.0,18.4 720.0,7.3 C840.0,-3.9 960.0,16.6 1080.0,21.0 C1200.0,25.5 1380.0,31.7 1440.0,33.8 L1440,140 L0,140 Z"/><path fill="var(--bg-1)" d="M0,126.7 C60.0,117.0 240.0,73.0 360.0,68.8 C480.0,64.7 600.0,99.4 720.0,101.7 C840.0,104.1 960.0,85.3 1080.0,83.1 C1200.0,80.8 1380.0,87.5 1440.0,88.3 L1440,140 L0,140 Z"/></svg>
+<svg viewBox="0 0 1440 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;margin-top:0;background-color:var(--bg-0);padding-top:1rem;min-height:60px;max-height:120px;"><path fill="color-mix(in srgb, var(--love) 10%, var(--bg-0))" d="M0,63.6 C60.0,67.7 240.0,97.5 360.0,88.1 C480.0,78.7 600.0,18.4 720.0,7.3 C840.0,-3.9 960.0,16.6 1080.0,21.0 C1200.0,25.5 1380.0,31.7 1440.0,33.8 L1440,140 L0,140 Z"/><path fill="var(--bg-1)" d="M0,126.7 C60.0,117.0 240.0,73.0 360.0,68.8 C480.0,64.7 600.0,99.4 720.0,101.7 C840.0,104.1 960.0,85.3 1080.0,83.1 C1200.0,80.8 1380.0,87.5 1440.0,88.3 L1440,140 L0,140 Z"/></svg>
 <div class="grid page" style="margin-top: 2rem;">
     <div class="content">
         <h2 class="h4" style="opacity: 0.9;">Constantly updated with new features</h2>
