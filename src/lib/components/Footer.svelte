@@ -7,7 +7,7 @@
   import MatrixIcon from "$lib/icons/Matrix.svelte";
 </script>
 
-<svg transition:slide={{ duration: 400 }} viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;margin-top:0;padding-top:2rem;"><path fill="var(--bg-0)" d="M0,30.8 C80.0,36.6 320.0,69.0 480.0,65.2 C640.0,61.5 800.0,12.7 960.0,8.3 C1120.0,3.9 1360.0,33.8 1440.0,38.9 L1440,120 L0,120 Z"/></svg>
+<svg transition:slide={{ duration: 400 }} viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:auto;display:block;margin-top:0;padding-top:2rem;min-height:60px;max-height:120px;"><path fill="var(--bg-0)" d="M0,30.8 C80.0,36.6 320.0,69.0 480.0,65.2 C640.0,61.5 800.0,12.7 960.0,8.3 C1120.0,3.9 1360.0,33.8 1440.0,38.9 L1440,120 L0,120 Z"/></svg>
 <footer
   class="background-bg0"
   transition:slide={{ duration: 400 }}
