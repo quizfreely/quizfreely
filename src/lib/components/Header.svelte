@@ -106,38 +106,40 @@
       display: none;
     }
   }
-  .nav-menu > div {
-    position: relative;
-  }
-  .nav-menu > div,
-  .nav-menu > div.current {
-    border-bottom: none;
-  }
-  .nav-menu > div > a {
-    color: var(--fg-0);
-  }
-  .nav-menu > div > a:hover,
-  .nav-menu > div.current > a:hover,
-  .nav-menu > div > a:focus,
-  .nav-menu > div.current > a:focus {
-    color: var(--main-alt);
-  }
-  .nav-menu > div.current > a {
-    color: var(--main);
-    font-weight: 500;
-  }
-  .nav-menu > div::before {
-      content: "";
-      position: absolute;
-      bottom: calc(1px - 0.2rem);
-      left: 0;
-      right: 0;
-      height: 0.2rem;
-      background-color: transparent;
-      border-radius: 1rem;
-      transition: background-color 0.4s ease; 
-  }
-  .nav-menu > div.current::before {
-      background-color: var(--main);
+  @media only screen and (width > 800px) { /* exclusive greater than to avoid overlapping styles at exactly 800px */
+    .nav-menu > div {
+      position: relative;
+    }
+    .nav-menu > div,
+    .nav-menu > div.current {
+      border-bottom: none;
+    }
+    .nav-menu > div > a {
+      color: var(--fg-0);
+    }
+    .nav-menu > div > a:hover,
+    .nav-menu > div.current > a:hover,
+    .nav-menu > div > a:focus,
+    .nav-menu > div.current > a:focus {
+      color: var(--main-alt);
+    }
+    .nav-menu > div.current > a {
+      color: var(--main);
+      font-weight: 500;
+    }
+    .nav-menu > div::before {
+        content: "";
+        position: absolute;
+        bottom: calc(1px - 0.2rem);
+        left: 0;
+        right: 0;
+        height: 0.2rem;
+        background-color: transparent;
+        border-radius: 1rem;
+        transition: background-color 0.4s ease; 
+    }
+    .nav-menu > div.current::before {
+        background-color: var(--main);
+    }
   }
 </style>
