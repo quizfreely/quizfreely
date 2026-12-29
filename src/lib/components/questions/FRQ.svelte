@@ -2,8 +2,6 @@
     import { idbApiLayer } from "$lib/idb-api-layer";
     import CheckmarkIcon from "$lib/icons/Checkmark.svelte";
     import XMarkIcon from "$lib/icons/CloseXMark.svelte";
-    import EyeIcon from "$lib/icons/Eye.svelte";
-    import EyeSlashIcon from "$lib/icons/EyeSlash.svelte";
     let { term, answerWith, viewOnly, showAccuracy, answerUpdateCallback, showCorrectAnswer, answeredString: initAnsweredString, userMarkedCorrect: initUserMarkedCorrect, userMarkedCorrectChangeCallback, questionId: initQuestionId } = $props();
     let manuallyMarkedCorrect = $state(initUserMarkedCorrect ?? false);
 
@@ -114,15 +112,15 @@
     {/if}
     {#if showAccuracy && showCorrectAnswer}
         <div>
-        <button class="alt text fg0" onclick={() => {
+        <button class="faint" onclick={() => {
             showCorrectAnswer = false;
-        }}><EyeSlashIcon /> Hide Correct Answer</button>
+        }}> Hide Correct Answer</button>
         </div>
     {:else if showAccuracy && (manuallyMarkedCorrect || !getQuestion().frq.correct)}
         <div>
-        <button class="alt text fg0" onclick={() => {
+        <button class="faint" onclick={() => {
             showCorrectAnswer = true;
-        }}><EyeIcon /> Show Correct Answer</button>
+        }}> Show Correct Answer</button>
         </div>
     {/if}
     {#if showAccuracy && manuallyMarkedCorrect}
