@@ -20,6 +20,7 @@ export async function load({ params, fetch }) {
         questionsCorrect
         questionsTotal
         questions {
+            id
             mcq {
                 term {
                     id

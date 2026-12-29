@@ -2,8 +2,10 @@
     import { idbApiLayer } from "$lib/idb-api-layer";
     import CheckmarkIcon from "$lib/icons/Checkmark.svelte";
     import XMarkIcon from "$lib/icons/CloseXMark.svelte";
-    let { term, answerWith, viewOnly, showAccuracy, answerUpdateCallback, showCorrectAnswer, answeredString: initAnsweredString, userMarkedCorrectChangeCallback, questionId: initQuestionId } = $props();
-    let manuallyMarkedCorrect = $state(false);
+    import EyeIcon from "$lib/icons/Eye.svelte";
+    import EyeSlashIcon from "$lib/icons/EyeSlash.svelte";
+    let { term, answerWith, viewOnly, showAccuracy, answerUpdateCallback, showCorrectAnswer, answeredString: initAnsweredString, userMarkedCorrect: initUserMarkedCorrect, userMarkedCorrectChangeCallback, questionId: initQuestionId } = $props();
+    let manuallyMarkedCorrect = $state(initUserMarkedCorrect ?? false);
 
     let questionId = initQuestionId;
     export function setQuestionId(id) {
@@ -66,7 +68,6 @@
                     })
                 });
                 const resp = await raw.json();
-                console.log(resp)
                 return resp?.data?.updatePracticeTestQuestion?.id != null
             } catch (err) {
                 console.error("Error in userMarkedCorrectChangeFRQ gql req:", err)
@@ -111,6 +112,19 @@
             term.def : term.term
         }</p>
     {/if}
+    {#if showAccuracy && showCorrectAnswer}
+        <div>
+        <button class="alt text fg0" onclick={() => {
+            showCorrectAnswer = false;
+        }}><EyeSlashIcon /> Hide Correct Answer</button>
+        </div>
+    {:else if showAccuracy && (manuallyMarkedCorrect || !getQuestion().frq.correct)}
+        <div>
+        <button class="alt text fg0" onclick={() => {
+            showCorrectAnswer = true;
+        }}><EyeIcon /> Show Correct Answer</button>
+        </div>
+    {/if}
     {#if showAccuracy && manuallyMarkedCorrect}
         <div class="flex" style="align-items: center;">
             <p class="fg0">Manually marked correct</p>
@@ -134,18 +148,5 @@
                 userMarkedCorrectChangeCallback?.();
             }
         }}>Manually mark as correct?</button>
-    {/if}
-    {#if showAccuracy && showCorrectAnswer}
-        <div>
-        <button class="faint" onclick={() => {
-            showCorrectAnswer = false;
-        }}>Hide Correct Answer</button>
-        </div>
-    {:else if showAccuracy && (manuallyMarkedCorrect || !getQuestion().frq.correct)}
-        <div>
-        <button class="faint" onclick={() => {
-            showCorrectAnswer = true;
-        }}>Show Correct Answer</button>
-        </div>
     {/if}
 </div>
