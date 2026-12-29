@@ -977,7 +977,7 @@ FRQs: ${numFRQsToAssign}`,
                                     : "..."}</span
                             >
                             <a
-                                href={data.authed && !data.local
+                                href={practiceTest.id?.includes?.("-")
                                     ? `/practice-tests/${practiceTest.id}`
                                     : `/practice-test/local?id=${practiceTest.id}`}
                                 class="fourpartthing-four"
