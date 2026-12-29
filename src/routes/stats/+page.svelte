@@ -822,11 +822,11 @@
                                 }">{tsPtScore}%</span>
                                 <span class="fourpartthing-two">{practiceTest.questionsCorrect}/{practiceTest.questionsTotal}</span>
                                 <span class="fourpartthing-three">{fancyTimestampReady ? fancyTimestamp.format(practiceTest.timestamp) : "..."}</span>
-                                <a href="{
-                                    data.authed && !data.local ?
+                                <a href={
+                                    practiceTest.id?.includes?.("-") ?
                                         `/practice-tests/${practiceTest.id}` :
                                         `/practice-test/local?id=${practiceTest.id}`
-                                }" class="fourpartthing-four" style="display: flex; align-items: center; gap: 0.4rem;">
+                                } class="fourpartthing-four" style="display: flex; align-items: center; gap: 0.4rem;">
                                     <span>View Details</span>
                                     <ForwardLongArrowIcon class="no-margin-top"></ForwardLongArrowIcon>
                                 </a>
