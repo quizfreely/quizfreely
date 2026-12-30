@@ -31,6 +31,7 @@
     import GridIcon from "$lib/icons/AppsGrid.svelte";
     import PlusIcon from "$lib/icons/Plus.svelte";
     import XMarkIcon from "$lib/icons/CloseXMark.svelte";
+    import LetterIcon from "$lib/icons/LetterA.svelte";
 
     import { footerState } from "$lib/components/footer.svelte.js";
 
@@ -392,20 +393,22 @@
             {/snippet}
             <Flashcards {terms} captionEnd={flashcardsCaptionEnd} />
                 <div id="terms-and-stuff-outer-div" style="--qzfr-og-fg-1: var(--fg-1);">
-                    <div class="caption grid list" style="--fg-1: var(--main);">
-                        <!-- <a -->
-                        <!--     class="button button-box flex qzfr-activity-button-box" -->
-                        <!--     href="{data.local ? `/flashcards?localStudyset=${data.localId}` : `/flashcards?studyset=${data.studyset.id}`}" -->
-                        <!-- > -->
-                        <!--     <IconFlashcards /> -->
-                        <!--     Flashcards -->
-                        <!-- </a> -->
+                    <div class="caption grid list-5" style="--fg-1: var(--main);">
+                        <a
+                            class="button button-box flex qzfr-activity-button-box"
+                            style="grid-area: a1"
+                            href="{data.local ? `/flashcards?localStudyset=${data.localId}` : `/flashcards?studyset=${data.studyset.id}`}"
+                        >
+                            <IconFlashcards />
+                            Flashcards
+                        </a>
                         <!-- <a href="/studyset/local/review-mode?id={ data.localId }" class="button alt"> -->
                         <!--   <IconReviewModeBook /> -->
                         <!--   Review Mode -->
                         <!-- </a> -->
                         <a
                             href="{data.local ? `/studyset/local/match?id=${data.localId}` : `/studysets/${data.studyset?.id}/match`}"
+                            style="grid-area: a2"
                             class="button button-box flex qzfr-activity-button-box"
                         >
                             <GridIcon />
@@ -414,6 +417,7 @@
                         <a
                             href="{data.local ? `/studyset/local/practice-test?id=${data.localId}` : `/studysets/${data.studyset?.id}/practice-test`}"
                             class="button button-box flex qzfr-activity-button-box"
+                            style="grid-area: a3"
                         >
                             <IconPracticeTestChecklist />
                             Practice Test
@@ -456,6 +460,15 @@
                         <a
                             href="{data.local ? `/studyset/local/stats?id=${data.localId}` : `/studysets/${data.studyset?.id}/stats`}"
                             class="button button-box flex qzfr-activity-button-box"
+                            style="grid-area: a4"
+                        >
+                            <LetterIcon />
+                            Type / Spell
+                        </a>
+                        <a
+                            href="{data.local ? `/studyset/local/stats?id=${data.localId}` : `/studysets/${data.studyset?.id}/stats`}"
+                            class="button button-box flex qzfr-activity-button-box"
+                            style="grid-area: a5"
                         >
                             <IconGraph />
                             Progress &amp; Stats
@@ -823,5 +836,31 @@
         display: flex;
         gap: 0.4rem;
         align-items: center;
+    }
+    .grid.list-5 {
+        grid-template-columns: repeat(6, 1fr);
+        grid-template-rows: auto auto;
+        grid-template-areas: "a1 a1 a2 a2 a3 a3"
+            ". a4 a4 a5 a5 .";
+    }
+    @media only screen and (max-width: 800px) {
+        .grid.list-5 {
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: auto auto auto;
+            grid-template-areas: "a1 a1 a2 a2"
+                "a3 a3 a4 a4"
+                ". a5 a5 .";
+        }
+    }
+    @media only screen and (max-width: 500px) {
+        .grid.list-5 {
+            grid-template-columns: 1fr;
+            grid-template-rows: auto auto auto auto auto;
+            grid-template-areas: "a1"
+                "a2"
+                "a3"
+                "a4"
+                "a5";
+        }
     }
 </style>

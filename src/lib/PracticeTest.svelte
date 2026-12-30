@@ -880,7 +880,7 @@ FRQs: ${numFRQsToAssign}`,
                                 "selected" : ""
                             }" style="display: flex; margin-top: 0.4rem;" onclick={() => questionTypesEnabled.frq = !questionTypesEnabled.frq}>
                                 <CheckmarkIcon class="button-box-selected-icon"></CheckmarkIcon>
-                                Free Response
+                                Written
                             </button>
                         </div>
                     </div>
