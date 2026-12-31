@@ -6,6 +6,7 @@
     import { fade, slide } from "svelte/transition";
     import { studysetSelection } from "$lib/studyset-selection.svelte.js";
     let { data } = $props();
+    import "$lib/activity-buttons.css";
 
     import TermsTable from "$lib/components/TermsTable.svelte";
     import Flashcards from "$lib/components/Flashcards.svelte";
@@ -31,7 +32,7 @@
     import GridIcon from "$lib/icons/AppsGrid.svelte";
     import PlusIcon from "$lib/icons/Plus.svelte";
     import XMarkIcon from "$lib/icons/CloseXMark.svelte";
-    import LetterIcon from "$lib/icons/LetterA.svelte";
+    import TextPenIcon from "$lib/icons/TextPen.svelte";
 
     import { footerState } from "$lib/components/footer.svelte.js";
 
@@ -392,8 +393,8 @@
                 </a>
             {/snippet}
             <Flashcards {terms} captionEnd={flashcardsCaptionEnd} />
-                <div id="terms-and-stuff-outer-div" style="--qzfr-og-fg-1: var(--fg-1);">
-                    <div class="caption grid list-5" style="--fg-1: var(--main);">
+                <div id="terms-and-stuff-outer-div">
+                    <div class="caption grid qzfr-grid-list-5">
                         <a
                             class="button button-box flex qzfr-activity-button-box"
                             style="grid-area: a1"
@@ -458,11 +459,11 @@
     <!--     }><PlusIcon /> Select Multiple</a> -->
     <!-- {/if} -->
                         <a
-                            href="{data.local ? `/studyset/local/stats?id=${data.localId}` : `/studysets/${data.studyset?.id}/stats`}"
+                            href={data.local ? `/type?localStudyset=${data.localId}` : `/type?studyset=${data.studyset?.id}`}
                             class="button button-box flex qzfr-activity-button-box"
                             style="grid-area: a4"
                         >
-                            <LetterIcon />
+                            <TextPenIcon />
                             Type / Spell
                         </a>
                         <a
@@ -828,39 +829,3 @@
         </div>
     </div>
 </main>
-<style>
-    .qzfr-activity-button-box,
-    .flex.qzfr-activity-button-box,
-    .button-box.qzfr-activity-button-box,
-    .button-box.flex.qzfr-activity-button-box {
-        display: flex;
-        gap: 0.4rem;
-        align-items: center;
-    }
-    .grid.list-5 {
-        grid-template-columns: repeat(6, 1fr);
-        grid-template-rows: auto auto;
-        grid-template-areas: "a1 a1 a2 a2 a3 a3"
-            ". a4 a4 a5 a5 .";
-    }
-    @media only screen and (max-width: 800px) {
-        .grid.list-5 {
-            grid-template-columns: 1fr 1fr 1fr 1fr;
-            grid-template-rows: auto auto auto;
-            grid-template-areas: "a1 a1 a2 a2"
-                "a3 a3 a4 a4"
-                ". a5 a5 .";
-        }
-    }
-    @media only screen and (max-width: 500px) {
-        .grid.list-5 {
-            grid-template-columns: 1fr;
-            grid-template-rows: auto auto auto auto auto;
-            grid-template-areas: "a1"
-                "a2"
-                "a3"
-                "a4"
-                "a5";
-        }
-    }
-</style>

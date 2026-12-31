@@ -1,0 +1,35 @@
+.qzfr-activity-button-box,
+.flex.qzfr-activity-button-box,
+.button-box.qzfr-activity-button-box,
+.button-box.flex.qzfr-activity-button-box {
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+}
+.grid.qzfr-grid-list-5 {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: auto auto;
+    grid-template-areas: "a1 a1 a2 a2 a3 a3"
+        ". a4 a4 a5 a5 .";
+    --fg-1: var(--main);
+}
+@media only screen and (max-width: 800px) {
+    .grid.qzfr-grid-list-5 {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: auto auto auto;
+        grid-template-areas: "a1 a1 a2 a2"
+            "a3 a3 a4 a4"
+            ". a5 a5 .";
+    }
+}
+@media only screen and (max-width: 500px) {
+    .grid.qzfr-grid-list-5 {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto auto;
+        grid-template-areas: "a1"
+            "a2"
+            "a3"
+            "a4"
+            "a5";
+    }
+}

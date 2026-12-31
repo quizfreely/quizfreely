@@ -5,6 +5,7 @@
     import { page } from "$app/state";
     import { idbApiLayer } from "$lib/idb-api-layer";
     import { slide } from "svelte/transition"
+    import "$lib/activity-buttons.css"
     import TermsTable from "$lib/components/TermsTable.svelte";
     import Flashcards from "$lib/components/Flashcards.svelte";
     import StudysetLinkBox from "$lib/components/StudysetLinkBox.svelte";
@@ -17,6 +18,8 @@
     import FullscreenIcon from "$lib/icons/FullscreenMaximize.svelte"
     import PlusIcon from "$lib/icons/Plus.svelte"
     import SearchIcon from "$lib/icons/Search.svelte"
+    import IconFlashcards from "$lib/icons/Flashcards.svelte"
+    import TextPenIcon from "$lib/icons/TextPen.svelte"
     let { data } = $props();
     let currentCloudIds = $state([...data.cloudIds]);
     let currentLocalIds = $state([...data.localIds]);
@@ -149,25 +152,47 @@
                     </button>
                 {/snippet}
             </Flashcards>
-            <div class="grid list caption">
+            <div class="grid qzfr-grid-list-5 caption">
+                <button
+                    class="button button-box flex qzfr-activity-button-box"
+                    style="grid-area: a1"
+                    onclick={() => {
+                        studysetSelection.clearSelection();
+                        goto(`/flashcards?${idSearchParams}`);
+                    }}
+                >
+                    <IconFlashcards />
+                    Flashcards
+                </button>
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/match?${idSearchParams}`);
-                }} class="alt">
+                }} class="button-box flex qzfr-activity-button-box" style="grid-area: a2;">
                     <GridIcon />
                     Match
                 </button>
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/practice-test?${idSearchParams}`);
-                }} class="alt">
+                }} class="button-box flex qzfr-activity-button-box" style="grid-area: a3;">
                     <PTIcon />
                     Practice Test
+                </button>
+                <button
+                    onclick={() => {
+                        studysetSelection.clearSelection();
+                        goto(`/type?${idSearchParams}`);
+                    }}
+                    class="button button-box flex qzfr-activity-button-box"
+                    style="grid-area: a4"
+                >
+                    <TextPenIcon />
+                    Type / Spell
                 </button>
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/stats?${idSearchParams}`);
-                }} class="alt">
+                }} class="button-box flex qzfr-activity-button-box" style="grid-area: a5;">
                     <GraphIcon />
                     Progress &amp; Stats
                 </button>
