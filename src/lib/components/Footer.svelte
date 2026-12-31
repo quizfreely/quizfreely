@@ -128,7 +128,7 @@
       v2.3.1 · <a href="/changelog/v2.0.0">New Features</a>
     </p>
     <p class="fg0" style="font-size: 0.9rem;">
-      © 2022-2026 Ehan Ahamed and contributors
+      © 2022-2027 Ehan Ahamed and contributors
       <span class="line">Licensed under AGPL-3.0</span>
     </p>
     <p class="fg0" style="font-size: 0.9rem;">
