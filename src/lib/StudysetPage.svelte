@@ -396,7 +396,7 @@
                 <div id="terms-and-stuff-outer-div">
                     <div class="caption grid qzfr-grid-list-5">
                         <a
-                            class="button button-box flex qzfr-activity-button-box"
+                            class="button button-box flex qzfr-activity-button-box text main"
                             style="grid-area: a1"
                             href="{data.local ? `/flashcards?localStudyset=${data.localId}` : `/flashcards?studyset=${data.studyset.id}`}"
                         >
@@ -410,14 +410,14 @@
                         <a
                             href="{data.local ? `/studyset/local/match?id=${data.localId}` : `/studysets/${data.studyset?.id}/match`}"
                             style="grid-area: a2"
-                            class="button button-box flex qzfr-activity-button-box"
+                            class="button button-box flex qzfr-activity-button-box text main"
                         >
                             <GridIcon />
                             Match
                         </a>
                         <a
                             href="{data.local ? `/studyset/local/practice-test?id=${data.localId}` : `/studysets/${data.studyset?.id}/practice-test`}"
-                            class="button button-box flex qzfr-activity-button-box"
+                            class="button button-box flex qzfr-activity-button-box text main"
                             style="grid-area: a3"
                         >
                             <IconPracticeTestChecklist />
@@ -425,7 +425,7 @@
                         </a>
                         <!-- <a -->
                         <!--     href={data.local ? `/spaced-repetition?localStudyset=${data.localId}` : `/spaced-repetition?studyset=${data.studyset?.id}`} -->
-                        <!--     class="button button-box flex qzfr-activity-button-box" -->
+                        <!--     class="button button-box flex qzfr-activity-button-box text main" -->
                         <!-- > -->
                         <!--     <SRSIcon /> -->
                         <!--     Spaced Repetition -->
@@ -443,7 +443,7 @@
     <!--             <XMarkIcon /> Deselect -->
     <!--         </button> -->
     <!--     {:else} -->
-    <!--         <button class="button-box flex qzfr-activity-button-box" onclick={() => { -->
+    <!--         <button class="button-box flex qzfr-activity-button-box text main" onclick={() => { -->
     <!--             studysetSelection.select({ -->
     <!--                 cloudId: data.studyset?.id, -->
     <!--                 localId: data.localId, -->
@@ -453,14 +453,14 @@
     <!--         </button> -->
     <!--     {/if} -->
     <!-- {:else} -->
-    <!--     <a class="button button-box flex qzfr-activity-button-box" href={data.local ? -->
+    <!--     <a class="button button-box flex qzfr-activity-button-box text main" href={data.local ? -->
     <!--         `/combine?localStudyset=${data.localId}` : -->
     <!--         `/combine?studyset=${data.studyset?.id}` -->
     <!--     }><PlusIcon /> Select Multiple</a> -->
     <!-- {/if} -->
                         <a
                             href={data.local ? `/type?localStudyset=${data.localId}` : `/type?studyset=${data.studyset?.id}`}
-                            class="button button-box flex qzfr-activity-button-box"
+                            class="button button-box flex qzfr-activity-button-box text main"
                             style="grid-area: a4"
                         >
                             <TextPenIcon />
@@ -468,7 +468,7 @@
                         </a>
                         <a
                             href="{data.local ? `/studyset/local/stats?id=${data.localId}` : `/studysets/${data.studyset?.id}/stats`}"
-                            class="button button-box flex qzfr-activity-button-box"
+                            class="button button-box flex qzfr-activity-button-box text main"
                             style="grid-area: a5"
                         >
                             <IconGraph />

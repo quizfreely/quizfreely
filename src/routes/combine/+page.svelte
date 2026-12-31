@@ -154,7 +154,7 @@
             </Flashcards>
             <div class="grid qzfr-grid-list-5 caption">
                 <button
-                    class="button button-box flex qzfr-activity-button-box"
+                    class="button button-box flex qzfr-activity-button-box text main"
                     style="grid-area: a1"
                     onclick={() => {
                         studysetSelection.clearSelection();
@@ -167,14 +167,14 @@
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/match?${idSearchParams}`);
-                }} class="button-box flex qzfr-activity-button-box" style="grid-area: a2;">
+                }} class="button-box flex qzfr-activity-button-box text main" style="grid-area: a2;">
                     <GridIcon />
                     Match
                 </button>
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/practice-test?${idSearchParams}`);
-                }} class="button-box flex qzfr-activity-button-box" style="grid-area: a3;">
+                }} class="button-box flex qzfr-activity-button-box text main" style="grid-area: a3;">
                     <PTIcon />
                     Practice Test
                 </button>
@@ -183,7 +183,7 @@
                         studysetSelection.clearSelection();
                         goto(`/type?${idSearchParams}`);
                     }}
-                    class="button button-box flex qzfr-activity-button-box"
+                    class="button button-box flex qzfr-activity-button-box text main"
                     style="grid-area: a4"
                 >
                     <TextPenIcon />
@@ -192,7 +192,7 @@
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/stats?${idSearchParams}`);
-                }} class="button-box flex qzfr-activity-button-box" style="grid-area: a5;">
+                }} class="button-box flex qzfr-activity-button-box text main" style="grid-area: a5;">
                     <GraphIcon />
                     Progress &amp; Stats
                 </button>
