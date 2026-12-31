@@ -395,7 +395,7 @@
                 <div id="terms-and-stuff-outer-div">
                     <div class="caption grid list">
                         <!-- <a -->
-                        <!--     class="button button-box flex qzfr-activity-button-box" -->
+                        <!--     class="button button-box flex qzfr-activity-button-box text main" -->
                         <!--     href="{data.local ? `/flashcards?localStudyset=${data.localId}` : `/flashcards?studyset=${data.studyset.id}`}" -->
                         <!-- > -->
                         <!--     <IconFlashcards /> -->
@@ -407,21 +407,21 @@
                         <!-- </a> -->
                         <a
                             href="{data.local ? `/studyset/local/match?id=${data.localId}` : `/studysets/${data.studyset?.id}/match`}"
-                            class="button button-box flex qzfr-activity-button-box"
+                            class="button button-box flex qzfr-activity-button-box text main"
                         >
                             <GridIcon />
                             Match
                         </a>
                         <a
                             href="{data.local ? `/studyset/local/practice-test?id=${data.localId}` : `/studysets/${data.studyset?.id}/practice-test`}"
-                            class="button button-box flex qzfr-activity-button-box"
+                            class="button button-box flex qzfr-activity-button-box text main"
                         >
                             <IconPracticeTestChecklist />
                             Practice Test
                         </a>
                         <!-- <a -->
                         <!--     href={data.local ? `/spaced-repetition?localStudyset=${data.localId}` : `/spaced-repetition?studyset=${data.studyset?.id}`} -->
-                        <!--     class="button button-box flex qzfr-activity-button-box" -->
+                        <!--     class="button button-box flex qzfr-activity-button-box text main" -->
                         <!-- > -->
                         <!--     <SRSIcon /> -->
                         <!--     Spaced Repetition -->
@@ -439,7 +439,7 @@
     <!--             <XMarkIcon /> Deselect -->
     <!--         </button> -->
     <!--     {:else} -->
-    <!--         <button class="button-box flex qzfr-activity-button-box" onclick={() => { -->
+    <!--         <button class="button-box flex qzfr-activity-button-box text main" onclick={() => { -->
     <!--             studysetSelection.select({ -->
     <!--                 cloudId: data.studyset?.id, -->
     <!--                 localId: data.localId, -->
@@ -449,14 +449,14 @@
     <!--         </button> -->
     <!--     {/if} -->
     <!-- {:else} -->
-    <!--     <a class="button button-box flex qzfr-activity-button-box" href={data.local ? -->
+    <!--     <a class="button button-box flex qzfr-activity-button-box text main" href={data.local ? -->
     <!--         `/combine?localStudyset=${data.localId}` : -->
     <!--         `/combine?studyset=${data.studyset?.id}` -->
     <!--     }><PlusIcon /> Select Multiple</a> -->
     <!-- {/if} -->
                         <a
                             href="{data.local ? `/studyset/local/stats?id=${data.localId}` : `/studysets/${data.studyset?.id}/stats`}"
-                            class="button button-box flex qzfr-activity-button-box"
+                            class="button button-box flex qzfr-activity-button-box text main"
                         >
                             <IconGraph />
                             Progress &amp; Stats

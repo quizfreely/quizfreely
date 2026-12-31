@@ -2,7 +2,6 @@
 .flex.qzfr-activity-button-box,
 .button-box.qzfr-activity-button-box,
 .button-box.flex.qzfr-activity-button-box {
-    --fg-1: var(--main);
     display: flex;
     gap: 0.4rem;
     align-items: center;

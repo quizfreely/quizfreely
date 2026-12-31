@@ -154,21 +154,21 @@
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/match?${idSearchParams}`);
-                }} class="button button-box flex qzfr-activity-button-box">
+                }} class="button button-box flex qzfr-activity-button-box text main">
                     <GridIcon />
                     Match
                 </button>
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/practice-test?${idSearchParams}`);
-                }} class="button button-box flex qzfr-activity-button-box">
+                }} class="button button-box flex qzfr-activity-button-box text main">
                     <PTIcon />
                     Practice Test
                 </button>
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/stats?${idSearchParams}`);
-                }} class="button button-box flex qzfr-activity-button-box">
+                }} class="button button-box flex qzfr-activity-button-box text main">
                     <GraphIcon />
                     Progress &amp; Stats
                 </button>
