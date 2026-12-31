@@ -5,6 +5,7 @@
     import { page } from "$app/state";
     import { idbApiLayer } from "$lib/idb-api-layer";
     import { slide } from "svelte/transition"
+    import "$lib/activity-buttons.css";
     import TermsTable from "$lib/components/TermsTable.svelte";
     import Flashcards from "$lib/components/Flashcards.svelte";
     import StudysetLinkBox from "$lib/components/StudysetLinkBox.svelte";
@@ -231,23 +232,5 @@
     }
     .gap-after-this-here-2 + .gap-before-this-here {
         margin-top: 2rem;
-    }
-    .qzfr-activity-button-box,
-    .flex.qzfr-activity-button-box,
-    .button-box.qzfr-activity-button-box,
-    .button-box.flex.qzfr-activity-button-box {
-        display: flex;
-        gap: 0.4rem;
-        align-items: center;
-    }
-    @media only screen and (max-width: 800px) {
-        .hide-when-vertical-grid-list,
-        .hide-when-vertical-grid-list.flex,
-        .hide-when-vertical-grid-list.qzfr-activity-button-box,
-        .hide-when-vertical-grid-list.flex.qzfr-activity-button-box,
-        .hide-when-vertical-grid-list.button-box.qzfr-activity-button-box,
-        .hide-when-vertical-grid-list.button-box.flex.qzfr-activity-button-box {
-            display: none;
-        }
     }
 </style>

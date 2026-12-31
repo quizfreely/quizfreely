@@ -6,6 +6,7 @@
     import { fade, slide } from "svelte/transition";
     import { studysetSelection } from "$lib/studyset-selection.svelte.js";
     let { data } = $props();
+    import "$lib/activity-buttons.css";
 
     import TermsTable from "$lib/components/TermsTable.svelte";
     import Flashcards from "$lib/components/Flashcards.svelte";
@@ -421,6 +422,7 @@
             <Flashcards {terms} captionEnd={flashcardsCaptionEnd} />
                 <div id="terms-and-stuff-outer-div">
                     <div class="caption grid list">
+<<<<<<< HEAD
                         <button
                             class="button-box flex qzfr-activity-button-box text main"
                             onclick={() => {
@@ -431,6 +433,15 @@
                             <IconFlashcards />
                             Flashcards
                         </button>
+=======
+                        <!-- <a -->
+                        <!--     class="button button-box flex qzfr-activity-button-box" -->
+                        <!--     href="{data.local ? `/flashcards?localStudyset=${data.localId}` : `/flashcards?studyset=${data.studyset.id}`}" -->
+                        <!-- > -->
+                        <!--     <IconFlashcards /> -->
+                        <!--     Flashcards -->
+                        <!-- </a> -->
+>>>>>>> 0a405aa5 (Fix activity buttons on combine page)
                         <!-- <a href="/studyset/local/review-mode?id={ data.localId }" class="button alt"> -->
                         <!--   <IconReviewModeBook /> -->
                         <!--   Review Mode -->
@@ -860,18 +871,3 @@
         </div>
     </div>
 </main>
-<style>
-    .qzfr-activity-button-box,
-    .flex.qzfr-activity-button-box,
-    .button-box.qzfr-activity-button-box,
-    .button-box.flex.qzfr-activity-button-box {
-        display: flex;
-        gap: 0.4rem;
-        align-items: center;
-    }
-    @media only screen and (max-width: 800px) {
-        .hide-when-vertical-grid-list {
-            display: none;
-        }
-    }
-</style>
