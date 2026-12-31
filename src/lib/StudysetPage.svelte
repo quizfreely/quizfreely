@@ -6,6 +6,7 @@
     import { fade, slide } from "svelte/transition";
     import { studysetSelection } from "$lib/studyset-selection.svelte.js";
     let { data } = $props();
+    import "$lib/activity-buttons.css";
 
     import TermsTable from "$lib/components/TermsTable.svelte";
     import Flashcards from "$lib/components/Flashcards.svelte";
@@ -391,8 +392,8 @@
                 </a>
             {/snippet}
             <Flashcards {terms} captionEnd={flashcardsCaptionEnd} />
-                <div id="terms-and-stuff-outer-div" style="--qzfr-og-fg-1: var(--fg-1);">
-                    <div class="caption grid list" style="--fg-1: var(--main);">
+                <div id="terms-and-stuff-outer-div">
+                    <div class="caption grid list">
                         <!-- <a -->
                         <!--     class="button button-box flex qzfr-activity-button-box" -->
                         <!--     href="{data.local ? `/flashcards?localStudyset=${data.localId}` : `/flashcards?studyset=${data.studyset.id}`}" -->
@@ -815,13 +816,3 @@
         </div>
     </div>
 </main>
-<style>
-    .qzfr-activity-button-box,
-    .flex.qzfr-activity-button-box,
-    .button-box.qzfr-activity-button-box,
-    .button-box.flex.qzfr-activity-button-box {
-        display: flex;
-        gap: 0.4rem;
-        align-items: center;
-    }
-</style>

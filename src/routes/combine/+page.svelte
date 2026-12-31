@@ -5,6 +5,7 @@
     import { page } from "$app/state";
     import { idbApiLayer } from "$lib/idb-api-layer";
     import { slide } from "svelte/transition"
+    import "$lib/activity-buttons.css";
     import TermsTable from "$lib/components/TermsTable.svelte";
     import Flashcards from "$lib/components/Flashcards.svelte";
     import StudysetLinkBox from "$lib/components/StudysetLinkBox.svelte";
@@ -153,21 +154,21 @@
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/match?${idSearchParams}`);
-                }} class="alt">
+                }} class="button button-box flex qzfr-activity-button-box">
                     <GridIcon />
                     Match
                 </button>
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/practice-test?${idSearchParams}`);
-                }} class="alt">
+                }} class="button button-box flex qzfr-activity-button-box">
                     <PTIcon />
                     Practice Test
                 </button>
                 <button onclick={() => {
                     studysetSelection.clearSelection();
                     goto(`/stats?${idSearchParams}`);
-                }} class="alt">
+                }} class="button button-box flex qzfr-activity-button-box">
                     <GraphIcon />
                     Progress &amp; Stats
                 </button>
