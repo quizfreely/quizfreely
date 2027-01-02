@@ -422,7 +422,6 @@
             <Flashcards {terms} captionEnd={flashcardsCaptionEnd} />
                 <div id="terms-and-stuff-outer-div">
                     <div class="caption grid list">
-<<<<<<< HEAD
                         <button
                             class="button-box flex qzfr-activity-button-box text main"
                             onclick={() => {
@@ -433,15 +432,6 @@
                             <IconFlashcards />
                             Flashcards
                         </button>
-=======
-                        <!-- <a -->
-                        <!--     class="button button-box flex qzfr-activity-button-box" -->
-                        <!--     href="{data.local ? `/flashcards?localStudyset=${data.localId}` : `/flashcards?studyset=${data.studyset.id}`}" -->
-                        <!-- > -->
-                        <!--     <IconFlashcards /> -->
-                        <!--     Flashcards -->
-                        <!-- </a> -->
->>>>>>> 0a405aa5 (Fix activity buttons on combine page)
                         <!-- <a href="/studyset/local/review-mode?id={ data.localId }" class="button alt"> -->
                         <!--   <IconReviewModeBook /> -->
                         <!--   Review Mode -->
