@@ -129,13 +129,8 @@
     </p>
     <p class="fg0" style="font-size: 0.9rem;">
       © 2022-2027 Ehan Ahamed and contributors
-      <span class="line">Licensed under AGPL-3.0</span>
-    </p>
-    <p class="fg0" style="font-size: 0.9rem;">
-      Quizfreely is fiscally sponsored by The Hack Foundation,
-      <span class="optional-line-500px"
-        >a 501(c)(3) nonprofit (EIN: 81-2908499)</span
-      >
+      <span class="line">Quizfreely is free/libre and open-source software</span>
+      <span class="line">Licensed under AGPL-3.0-or-later</span>
     </p>
   </div>
 </footer>
